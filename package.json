@@ -11,7 +11,8 @@
     "dev": "nx run-many -t dev --parallel=20",
     "build": "nx run-many -t build",
     "test": "nx run-many -t test",
-    "typecheck": "nx run-many -t typecheck"
+    "typecheck": "nx run-many -t typecheck",
+    "create-site": "node tools/generators/create-site/cli.mjs"
   },
   "devDependencies": {
     "nx": "^24.1.0",
