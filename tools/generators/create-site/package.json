@@ -1,0 +1,22 @@
+{
+  "name": "@platform/create-site",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "nx": {
+    "targets": {
+      "test": {
+        "inputs": [
+          "default",
+          "{workspaceRoot}/apps/site-vpn/app/**/*",
+          "{workspaceRoot}/apps/site-vpn/package.json",
+          "{workspaceRoot}/apps/site-vpn/tsconfig.json",
+          "{workspaceRoot}/apps/site-vpn/*.mjs"
+        ]
+      }
+    }
+  }
+}

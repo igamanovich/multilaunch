@@ -1,0 +1,52 @@
+import { defineConfig } from '@platform/config-schema';
+
+// Placeholder content: replace the texts and prices before publishing.
+export default defineConfig({
+  meta: {
+    name: __NAME__,
+    domain: __DOMAIN__,
+    title: __NAME__,
+    description: 'Software that helps your team do its best work.',
+  },
+  theme: { preset: 'saas-light' },
+  business: { type: 'saas' },
+  content: {
+    nav: [
+      { label: 'Features', href: '#features' },
+      { label: 'Pricing', href: '#pricing' },
+    ],
+    hero: {
+      title: 'Get more done together',
+      subtitle: 'Describe in one sentence the problem your product solves.',
+      primaryAction: { label: 'See plans', href: '#pricing' },
+      secondaryAction: { label: 'Explore features', href: '#features' },
+    },
+    features: {
+      title: 'What you get',
+      items: [
+        { title: 'First benefit', description: 'Explain what it saves or improves.' },
+        { title: 'Integrations', description: 'Name the tools you connect to.' },
+        { title: 'Reports', description: 'Show what users can measure.' },
+      ],
+    },
+    pricing: {
+      title: 'Pricing',
+      plans: [
+        {
+          name: 'Free',
+          price: '$0',
+          features: ['Core features'],
+          action: { label: 'Choose Free', href: '#pricing' },
+        },
+        {
+          name: 'Pro',
+          price: '$0',
+          period: 'month',
+          features: ['Everything in Free', 'Integrations'],
+          action: { label: 'Choose Pro', href: '#pricing' },
+          highlighted: true,
+        },
+      ],
+    },
+  },
+});

@@ -1,0 +1,53 @@
+import { defineConfig } from '@platform/config-schema';
+
+// Placeholder content: replace the texts and prices before publishing.
+export default defineConfig({
+  meta: {
+    name: __NAME__,
+    domain: __DOMAIN__,
+    title: __NAME__,
+    description: 'A fast and private VPN service.',
+  },
+  theme: { preset: 'vpn-dark' },
+  business: { type: 'vpn' },
+  content: {
+    nav: [
+      { label: 'Features', href: '#features' },
+      { label: 'Pricing', href: '#pricing' },
+    ],
+    hero: {
+      title: 'Browse privately, anywhere',
+      subtitle: 'Describe in one sentence why people should use your VPN.',
+      primaryAction: { label: 'See plans', href: '#pricing' },
+      secondaryAction: { label: 'Explore features', href: '#features' },
+    },
+    features: {
+      title: 'Why choose us',
+      items: [
+        { title: 'Modern protocols', description: 'Name the protocols you support.' },
+        { title: 'Locations', description: 'Say where your servers are.' },
+        { title: 'Devices', description: 'List the supported platforms.' },
+      ],
+    },
+    pricing: {
+      title: 'Pricing',
+      plans: [
+        {
+          name: 'Monthly',
+          price: '$0',
+          period: 'month',
+          features: ['All locations'],
+          action: { label: 'Choose Monthly', href: '#pricing' },
+        },
+        {
+          name: 'Yearly',
+          price: '$0',
+          period: 'year',
+          features: ['All locations', 'Priority support'],
+          action: { label: 'Choose Yearly', href: '#pricing' },
+          highlighted: true,
+        },
+      ],
+    },
+  },
+});

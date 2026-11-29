@@ -1,0 +1,41 @@
+import { defineConfig } from '@platform/config-schema';
+
+// Placeholder content: replace the texts, games and prices before publishing.
+export default defineConfig({
+  meta: {
+    name: __NAME__,
+    domain: __DOMAIN__,
+    title: __NAME__,
+    description: 'A store for PC game keys.',
+  },
+  theme: { preset: 'gaming-neon' },
+  business: { type: 'steam' },
+  content: {
+    nav: [
+      { label: 'Games', href: '#catalog' },
+      { label: 'How it works', href: '#features' },
+    ],
+    hero: {
+      title: 'Game keys without the guesswork',
+      subtitle: 'Describe in one sentence why people should buy from you.',
+      primaryAction: { label: 'Browse games', href: '#catalog' },
+      secondaryAction: { label: 'How it works', href: '#features' },
+    },
+    features: {
+      title: 'How it works',
+      items: [
+        { title: 'Pick a game', description: 'Check the platform and region before you buy.' },
+        { title: 'Get your key', description: 'The key arrives by email after payment.' },
+        { title: 'Activate it', description: 'Redeem the key in your game launcher.' },
+      ],
+    },
+    catalog: {
+      title: 'Game keys',
+      games: [
+        { title: 'Example Game One', platform: 'Steam', price: '$0' },
+        { title: 'Example Game Two', platform: 'GOG', price: '$0' },
+        { title: 'Example Game Three', platform: 'Epic', price: '$0' },
+      ],
+    },
+  },
+});
