@@ -1,6 +1,7 @@
 packages:
   - apps/*
   - libs/*
+  - tools/generators/*
 
 # Dependency install scripts that are deliberately not run
 allowBuilds:
