@@ -1,0 +1,22 @@
+/* Maps runtime theme variables (set by theme-engine) to Tailwind tokens. */
+@source './';
+
+@theme inline {
+  --color-primary: var(--theme-primary);
+  --color-on-primary: var(--theme-on-primary);
+  --color-accent: var(--theme-accent);
+  --color-background: var(--theme-background);
+  --color-surface: var(--theme-surface);
+  --color-foreground: var(--theme-foreground);
+  --color-muted: var(--theme-muted);
+  --font-sans: var(--theme-font);
+  --radius-theme: var(--theme-radius);
+}
+
+@layer base {
+  body {
+    background: var(--theme-background);
+    color: var(--theme-foreground);
+    font-family: var(--theme-font);
+  }
+}

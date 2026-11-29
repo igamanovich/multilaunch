@@ -1,0 +1,8 @@
+packages:
+  - apps/*
+  - libs/*
+
+# Dependency install scripts that are deliberately not run
+allowBuilds:
+  nx: false
+  sharp: false
